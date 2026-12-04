@@ -1,0 +1,13 @@
+[rho999] units 26 (Bihar + 25), months 68, masked cells 41, held-out states []
+sampled in 1650s
+parameters 2178: max R-hat 1.1164, min bulk ESS 21, min tail ESS 50; divergences 0; at max tree depth 1.000
+hyperparameters: {'rho': (0.9897, 0.9744, 0.9979), 'sig_u': (0.0238, 0.0201, 0.0278), 'sig_seas': (0.0844, 0.0742, 0.0949), 'phi': (584.2781, 458.2626, 745.5444)}
+PPC: 95% interval coverage 0.976, 50% 0.666; Pearson ppp 0.00; innovation ACF lag1 -0.016, lag2 -0.015, lag3 -0.017, lag6 -0.014, lag12 -0.003; Pearson-residual ACF {1: 0.008887147188273182, 12: -0.018090485212697467}
+                                 period  observed  expected    pct     lo    hi  p_fall  deaths_averted
+              Apr-Dec 2016 (months 0-8)      3548   4149.88 -14.50 -23.90 -4.13    1.00          601.88
+             Jan-Mar 2017 (months 9-11)      1299   1327.34  -2.13 -16.36 16.51    0.60           28.34
+         Apr 2016-Mar 2017 (first year)      4847   5479.11 -11.54 -21.42 -0.25    0.98          632.11
+Apr-Dec 2017 (SC highway ban in donors)      4255   4083.85   4.19 -14.36 25.76    0.34         -171.15
+                                   2018      6729   5515.02  22.01  -3.32 54.63    0.05        -1213.98
+                           Jan-Aug 2019      5087   3778.04  34.65   3.09 77.95    0.01        -1308.96
+saved rho999

@@ -1,0 +1,10 @@
+{
+ "n": 1727,
+ "df_resid": 1359.0,
+ "pearson_dispersion": 5.426523724974052,
+ "ct_alpha": 0.00876110339025113,
+ "ct_t": 24.091366434273485,
+ "ct_p_one_sided": 4.323057027263043e-111,
+ "implied_var_ratio_at_bihar_mean": 5.200820235869678,
+ "bihar_mean": 479.4852941176471
+}

@@ -1,0 +1,24 @@
+[poisson_space3] units 26 (Bihar + 25), months 68, masked cells 205, held-out states ['Karnataka', 'Telangana', 'Odisha', 'Delhi']
+sampled in 356s
+parameters 2245: max R-hat 1.0338, min bulk ESS 103, min tail ESS 240; divergences 0; at max tree depth 0.000
+hyperparameters: {'rho': (0.875, 0.823, 0.9254), 'sig_u': (0.0524, 0.0455, 0.0594), 'sig_seas': (0.0764, 0.0655, 0.0879)}
+largest Pearson residuals: [('Meghalaya', '2017-02-01', 37, 18, 4.6), ('Uttarakhand', '2018-07-01', 140, 96, 4.5), ('Meghalaya', '2019-03-01', 37, 19, 4.1), ('Assam', '2017-12-01', 152, 197, -3.2), ('J&K & Ladakh', '2019-02-01', 37, 62, -3.1), ('Himachal Pradesh', '2019-06-01', 152, 118, 3.1), ('Himachal Pradesh', '2014-11-01', 141, 109, 3.1), ('Meghalaya', '2018-05-01', 3, 14, -2.9)]
+share |Pearson| > 3: 0.0045; ppp excluding |r| > 4 (3 cells): 0.00
+PPC: 95% interval coverage 0.986, 50% 0.748; Pearson ppp 0.00; innovation ACF lag1 -0.066, lag2 -0.027, lag3 -0.012, lag6 -0.009, lag12 +0.009; Pearson-residual ACF {1: -0.0591847865002324, 12: -0.029135593794519715}
+                                 period  observed  expected    pct     lo    hi  p_fall  deaths_averted
+              Apr-Dec 2016 (months 0-8)      3548   4117.50 -13.83 -26.70  1.47    0.96          569.50
+             Jan-Mar 2017 (months 9-11)      1299   1323.19  -1.83 -21.60 23.21    0.56           24.19
+         Apr 2016-Mar 2017 (first year)      4847   5444.16 -10.97 -24.56  5.18    0.92          597.16
+Apr-Dec 2017 (SC highway ban in donors)      4255   4009.26   6.13 -14.42 32.82    0.30         -245.74
+                                   2018      6729   5444.45  23.59  -0.03 54.98    0.03        -1284.55
+                           Jan-Aug 2019      5087   3698.21  37.55   7.76 76.13    0.01        -1388.79
+    state            period  observed  expected    pct      lo     hi  crI_covers_zero  pred_total_pit  monthly_95pi_coverage
+Karnataka      Apr-Dec 2016      8126  8832.081 -7.995 -22.313  7.391             True           0.157                  1.000
+Karnataka Apr 2016-Mar 2017     10841 11794.128 -8.081 -22.013  8.040             True           0.161                  1.000
+Telangana      Apr-Dec 2016      5440  5586.767 -2.627 -17.263 15.217             True           0.377                  1.000
+Telangana Apr 2016-Mar 2017      7120  7428.753 -4.156 -19.030 13.354             True           0.314                  1.000
+   Odisha      Apr-Dec 2016      3259  3254.860  0.127 -14.909 17.811             True           0.505                  1.000
+   Odisha Apr 2016-Mar 2017      4480  4409.254  1.604 -14.138 19.527             True           0.574                  1.000
+    Delhi      Apr-Dec 2016      1160  1270.644 -8.708 -23.405  7.859             True           0.164                  0.889
+    Delhi Apr 2016-Mar 2017      1532  1700.044 -9.885 -24.360  7.046             True           0.128                  0.889
+saved poisson_space3

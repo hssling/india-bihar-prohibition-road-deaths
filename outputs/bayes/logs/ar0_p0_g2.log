@@ -1,0 +1,24 @@
+[ar0_space2] units 26 (Bihar + 25), months 68, masked cells 205, held-out states ['Maharashtra', 'Andhra Pradesh', 'Punjab', 'Assam']
+sampled in 199s
+parameters 476: max R-hat 1.0445, min bulk ESS 158, min tail ESS 340; divergences 0; at max tree depth 0.000
+hyperparameters: {'sig_seas': (0.0771, 0.0657, 0.0899), 'phi': (96.1742, 84.612, 108.316)}
+largest Pearson residuals: [('Meghalaya', '2017-02-01', 37, 16, 5.0), ('Uttarakhand', '2018-07-01', 140, 80, 5.0), ('Meghalaya', '2019-03-01', 37, 17, 4.3), ('J&K & Ladakh', '2014-07-01', 124, 84, 3.2), ('Himachal Pradesh', '2014-11-01', 141, 98, 3.0), ('Tamil Nadu', '2019-01-01', 993, 1420, -2.9), ('Tamil Nadu', '2019-03-01', 925, 1322, -2.8), ('Tamil Nadu', '2019-07-01', 889, 1269, -2.8)]
+share |Pearson| > 3: 0.0032; ppp excluding |r| > 4 (3 cells): 0.38
+PPC: 95% interval coverage 0.969, 50% 0.612; Pearson ppp 0.13; innovation ACF ; Pearson-residual ACF {1: 0.32612614941889767, 12: 0.16056626845540464}
+                                 period  observed  expected    pct     lo    hi  p_fall  deaths_averted
+              Apr-Dec 2016 (months 0-8)      3548   4089.01 -13.23 -17.91 -8.32    1.00          541.01
+             Jan-Mar 2017 (months 9-11)      1299   1319.09  -1.52  -8.34  5.91    0.66           20.09
+         Apr 2016-Mar 2017 (first year)      4847   5407.80 -10.37 -14.61 -5.95    1.00          560.80
+Apr-Dec 2017 (SC highway ban in donors)      4255   4076.13   4.39  -1.22 10.22    0.06         -178.87
+                                   2018      6729   5530.49  21.67  15.99 27.63    0.00        -1198.51
+                           Jan-Aug 2019      5087   3797.11  33.97  26.98 41.16    0.00        -1289.89
+         state            period  observed  expected    pct      lo     hi  crI_covers_zero  pred_total_pit  monthly_95pi_coverage
+   Maharashtra      Apr-Dec 2016      9542 10145.064 -5.944 -10.519 -1.108            False           0.083                  1.000
+   Maharashtra Apr 2016-Mar 2017     12644 13613.980 -7.125 -11.118 -2.757            False           0.031                  1.000
+Andhra Pradesh      Apr-Dec 2016      6433  6385.273  0.747  -4.368  6.010             True           0.562                  1.000
+Andhra Pradesh Apr 2016-Mar 2017      8568  8505.012  0.741  -3.782  5.461             True           0.580                  1.000
+        Punjab      Apr-Dec 2016      3886  3763.931  3.243  -2.068  8.980             True           0.752                  1.000
+        Punjab Apr 2016-Mar 2017      5042  4976.777  1.311  -3.481  6.249             True           0.627                  1.000
+         Assam      Apr-Dec 2016      1863  1901.183 -2.008  -7.347  3.666             True           0.333                  0.889
+         Assam Apr 2016-Mar 2017      2682  2587.823  3.639  -1.180  8.892             True           0.795                  0.889
+saved ar0_space2

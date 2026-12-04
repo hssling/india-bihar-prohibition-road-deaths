@@ -1,0 +1,10 @@
+               window  tau_log      pct       lo      hi  placebo_se_log  n_donors  n_placebo  p_rank    season
+         Apr-Dec 2016  -0.1550 -14.3551 -24.6936 -2.5973          0.0656        22         13  0.0714 untreated
+    Apr 2016-Mar 2017  -0.1252 -11.7691 -21.0027 -1.4563          0.0564        22         13  0.0714 untreated
+    Apr 2016-Dec 2017  -0.0321  -3.1626 -12.6917  7.4065          0.0529        22         13  0.7143 untreated
+placebo date Apr 2015  -0.0090  -0.8947  -6.7178  5.2920          0.0309        22         13  0.7857 untreated
+               window  pre_rmse_bihar  pre_rmse_placebo_median  pre_rmse_placebo_min  pre_rmse_placebo_max                                    top_time_weights  n_time_weights_gt_0  n_unit_weights_gt_0  max_unit_weight
+         Apr-Dec 2016          0.0629                   0.0500                0.0307                0.0773 2015-12:0.20;2016-01:0.16;2015-02:0.13;2015-10:0.13                   11                   22           0.0571
+    Apr 2016-Mar 2017          0.0633                   0.0508                0.0311                0.0785 2015-12:0.19;2015-02:0.17;2015-10:0.16;2015-05:0.10                   10                   22           0.0558
+    Apr 2016-Dec 2017          0.0640                   0.0522                0.0318                0.0807 2016-01:0.24;2016-03:0.18;2015-09:0.13;2015-10:0.12                   11                   22           0.0538
+placebo date Apr 2015          0.0583                   0.0441                0.0290                0.0711 2015-01:0.30;2014-10:0.30;2015-03:0.21;2014-01:0.08                    8                   22           0.0564

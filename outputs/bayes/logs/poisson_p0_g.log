@@ -1,0 +1,13 @@
+[poisson] units 26 (Bihar + 25), months 68, masked cells 41, held-out states []
+sampled in 307s
+parameters 2177: max R-hat 1.0427, min bulk ESS 74, min tail ESS 216; divergences 0; at max tree depth 0.000
+hyperparameters: {'rho': (0.9034, 0.8547, 0.9473), 'sig_u': (0.0463, 0.0401, 0.0528), 'sig_seas': (0.0779, 0.0676, 0.0886)}
+PPC: 95% interval coverage 0.984, 50% 0.732; Pearson ppp 0.00; innovation ACF lag1 -0.064, lag2 -0.035, lag3 -0.021, lag6 -0.011, lag12 +0.008; Pearson-residual ACF {1: -0.05887366232692557, 12: -0.028130965971420487}
+                                 period  observed  expected    pct     lo    hi  p_fall  deaths_averted
+              Apr-Dec 2016 (months 0-8)      3548   4092.29 -13.30 -25.61  1.32    0.96          544.29
+             Jan-Mar 2017 (months 9-11)      1299   1306.08  -0.54 -20.02 23.84    0.52            7.08
+         Apr 2016-Mar 2017 (first year)      4847   5405.01 -10.32 -23.68  5.43    0.91          558.01
+Apr-Dec 2017 (SC highway ban in donors)      4255   4004.96   6.24 -14.22 33.52    0.29         -250.04
+                                   2018      6729   5429.53  23.93  -1.25 56.20    0.03        -1299.47
+                           Jan-Aug 2019      5087   3704.46  37.32   6.13 77.30    0.01        -1382.54
+saved poisson

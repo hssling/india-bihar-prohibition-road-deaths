@@ -1,0 +1,24 @@
+[poisson_space1] units 26 (Bihar + 25), months 68, masked cells 205, held-out states ['Tamil Nadu', 'Madhya Pradesh', 'Haryana', 'Jharkhand']
+sampled in 295s
+parameters 2245: max R-hat 1.0288, min bulk ESS 141, min tail ESS 368; divergences 0; at max tree depth 0.000
+hyperparameters: {'rho': (0.8263, 0.7582, 0.8881), 'sig_u': (0.051, 0.0439, 0.0584), 'sig_seas': (0.0752, 0.0642, 0.0866)}
+largest Pearson residuals: [('Meghalaya', '2017-02-01', 37, 17, 4.8), ('Uttarakhand', '2018-07-01', 140, 95, 4.7), ('Meghalaya', '2019-03-01', 37, 19, 4.1), ('Assam', '2017-12-01', 152, 197, -3.2), ('J&K & Ladakh', '2019-02-01', 37, 62, -3.2), ('Himachal Pradesh', '2014-11-01', 141, 108, 3.2), ('Himachal Pradesh', '2019-06-01', 152, 120, 2.9), ('Meghalaya', '2018-05-01', 3, 14, -2.9)]
+share |Pearson| > 3: 0.0038; ppp excluding |r| > 4 (3 cells): 0.01
+PPC: 95% interval coverage 0.985, 50% 0.748; Pearson ppp 0.00; innovation ACF lag1 -0.049, lag2 -0.027, lag3 -0.012, lag6 -0.003, lag12 +0.011; Pearson-residual ACF {1: -0.038380442976589345, 12: -0.02015607357223414}
+                                 period  observed  expected    pct     lo    hi  p_fall  deaths_averted
+              Apr-Dec 2016 (months 0-8)      3548   4069.50 -12.81 -23.88 -0.25    0.98          521.50
+             Jan-Mar 2017 (months 9-11)      1299   1292.21   0.53 -16.87 21.71    0.48           -6.79
+         Apr 2016-Mar 2017 (first year)      4847   5366.54  -9.68 -21.05  3.10    0.93          519.54
+Apr-Dec 2017 (SC highway ban in donors)      4255   3938.62   8.03  -9.46 28.74    0.18         -316.38
+                                   2018      6729   5436.40  23.78   4.07 47.28    0.01        -1292.60
+                           Jan-Aug 2019      5087   3704.56  37.32  14.42 65.24    0.00        -1382.44
+         state            period  observed  expected    pct      lo     hi  crI_covers_zero  pred_total_pit  monthly_95pi_coverage
+    Tamil Nadu      Apr-Dec 2016     12819 12359.777  3.715  -9.800 18.948             True           0.705                    1.0
+    Tamil Nadu Apr 2016-Mar 2017     16967 16507.937  2.781 -10.358 17.060             True           0.654                    1.0
+Madhya Pradesh      Apr-Dec 2016      7006  7276.741 -3.721 -16.399 10.745             True           0.295                    1.0
+Madhya Pradesh Apr 2016-Mar 2017      9478  9609.194 -1.365 -14.548 13.211             True           0.427                    1.0
+       Haryana      Apr-Dec 2016      3817  3621.602  5.395  -8.873 21.226             True           0.760                    1.0
+       Haryana Apr 2016-Mar 2017      5089  4793.953  6.155  -8.059 21.126             True           0.800                    1.0
+     Jharkhand      Apr-Dec 2016      2232  2196.303  1.625 -11.853 17.327             True           0.578                    1.0
+     Jharkhand Apr 2016-Mar 2017      3048  2936.452  3.799  -9.226 19.104             True           0.707                    1.0
+saved poisson_space1

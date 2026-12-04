@@ -1,38 +1,101 @@
 {
-  "_note": "Values reported in the manuscript (rounded); verify.py recomputes each from data/ and outputs/.",
-  "sdid_pct": {
-    "Apr-Dec 2016": -16.4,
-    "Apr 2016-Mar 2017": -11.7,
-    "Apr 2016-Dec 2017": -4.8,
-    "placebo date Apr 2015": 1.6
+  "_note": "Values reported in the revised manuscript (R1, v1.1.0), rounded as printed; verify.py recomputes each from data/ and outputs/.",
+  "panel_bihar_killed": {
+    "2014": 4913,
+    "2015": 5421,
+    "2016": 4901,
+    "2017": 5554
   },
-  "sdid_p": {
-    "Apr-Dec 2016": 0.059,
-    "Apr 2016-Mar 2017": 0.059,
-    "Apr 2016-Dec 2017": 0.47,
-    "placebo date Apr 2015": 0.71
-  },
-  "trend_did": {
-    "with Bihar trend|Apr-Dec 2016": [
-      -16.0,
-      -20.3,
-      -11.5
+  "sdid": {
+    "Apr-Dec 2016": [
+      -15.2,
+      -24.6,
+      -4.7,
+      0.059
     ],
-    "with Bihar trend|2017": [
-      -3.0,
-      -9.9,
-      4.5
-    ],
-    "no Bihar trend|Apr-Dec 2016": [
-      -12.7,
-      -16.2,
-      -9.1
-    ],
-    "with Bihar trend|pre-trend per year": [
-      2.6,
+    "placebo date Apr 2015": [
+      -1.3,
       null,
-      null
+      null,
+      0.71
     ]
+  },
+  "sdid_season_alt": {
+    "all": -16.8,
+    "pre": -13.6
+  },
+  "imputation": {
+    "with Bihar trend|Apr-Dec 2016": [
+      -17.1,
+      -26.6,
+      -6.3,
+      0.059
+    ],
+    "with Bihar trend|Jan-Mar 2017": [
+      -6.0,
+      -20.8,
+      11.6,
+      0.29
+    ],
+    "no trend|Apr-Dec 2016": [
+      -12.7,
+      -22.4,
+      -1.8,
+      0.12
+    ]
+  },
+  "imputation_trend_pct_per_year": 3.5,
+  "imputation_placebo_range_interval": {
+    "with Bihar trend|Apr-Dec 2016": [
+      -27.4,
+      -6.3
+    ],
+    "no trend|Apr-Dec 2016": [
+      -18.6,
+      0.3
+    ]
+  },
+  "imputation_placebo_in_time_trend": [
+    6.1,
+    -3.8,
+    17.0,
+    0.35
+  ],
+  "sdid_without_neighbours": [
+    -14.4,
+    -24.7,
+    -2.6,
+    0.071
+  ],
+  "imputation_placebo_in_time_no_trend": [
+    6.7,
+    -2.2,
+    16.5,
+    0.18
+  ],
+  "event_study": {
+    "Q_p_rank": 0.53,
+    "lead_mean_pct": 4.5,
+    "lead_mean_lo": -3.4,
+    "lead_mean_hi": 12.9,
+    "att_pct": -15.5,
+    "att_lo": -23.7,
+    "att_hi": -6.3,
+    "att_trend_pct": -19.1,
+    "att_trend_lo": -28.0,
+    "att_trend_hi": -9.0
+  },
+  "fe_diagnostics": {
+    "r2": 0.988,
+    "resid_sd": 0.087,
+    "quad_p_rank": 0.82,
+    "ac1_median": 0.29,
+    "excess_kurtosis": 0.9,
+    "lb_states_p_lt_05": 14
+  },
+  "overdispersion": {
+    "pearson_dispersion": 5.4,
+    "ct_t": 24.1
   },
   "bayes": {
     "Apr-Dec 2016 (months 0-8)": [
@@ -68,16 +131,16 @@
     "expected": 4137,
     "averted": 589
   },
+  "bayes_checks": {
+    "n_sampled_params": 2178,
+    "max_rhat_identified": 1.01,
+    "cov95": 0.977,
+    "heldout_cover_zero": 15
+  },
   "recording_relative_pct": {
     "accidents": -19.6,
     "injuries": -19.8,
     "deaths": -15.1
   },
-  "night_day_triple_diff_2016": 4.8,
-  "panel_bihar_killed": {
-    "2014": 4913,
-    "2015": 5421,
-    "2016": 4901,
-    "2017": 5554
-  }
+  "night_day_triple_diff_2016": 4.8
 }

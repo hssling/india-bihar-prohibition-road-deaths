@@ -1,0 +1,11 @@
+[main_placebo2015] units 26 (Bihar + 25), months 68, masked cells 53, held-out states []
+sampled in 684s
+parameters 2246: max R-hat 1.0180, min bulk ESS 94, min tail ESS 263; divergences 0; at max tree depth 0.139
+hyperparameters: {'rho': (0.9748, 0.9618, 0.9799), 'sig_u': (0.0258, 0.0222, 0.0299), 'sig_seas': (0.083, 0.0731, 0.094), 'phi': (628.0284, 481.4608, 821.3991)}
+largest Pearson residuals: [('Uttarakhand', '2018-07-01', 140, 86, 5.4), ('Meghalaya', '2017-02-01', 37, 17, 4.9), ('Meghalaya', '2019-03-01', 37, 18, 4.3), ('Assam', '2017-12-01', 152, 218, -3.8), ('Himachal Pradesh', '2014-11-01', 141, 102, 3.5), ('Andhra Pradesh', '2015-07-01', 791, 666, 3.4), ('Himachal Pradesh', '2019-06-01', 152, 114, 3.3), ('J&K & Ladakh', '2019-02-01', 37, 64, -3.2)]
+share |Pearson| > 3: 0.0058; ppp excluding |r| > 4 (3 cells): 0.04
+PPC: 95% interval coverage 0.976, 50% 0.670; Pearson ppp 0.01; innovation ACF lag1 -0.017, lag2 -0.017, lag3 -0.015, lag6 -0.012, lag12 +0.000; Pearson-residual ACF {1: 0.002644841282443604, 12: -0.01465440489265048}
+                   period  observed  expected  pct     lo    hi  p_fall  deaths_averted
+placebo Apr 2015-Dec 2015      4174   3813.48 9.45  -3.63 24.25    0.08         -360.52
+     placebo Jan-Mar 2016      1353   1338.56 1.08 -14.85 20.00    0.45          -14.44
+saved main_placebo2015

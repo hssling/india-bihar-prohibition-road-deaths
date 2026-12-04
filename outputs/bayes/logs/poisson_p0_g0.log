@@ -1,0 +1,24 @@
+[poisson_space0] units 26 (Bihar + 25), months 68, masked cells 205, held-out states ['Uttar Pradesh', 'Rajasthan', 'West Bengal', 'Chhattisgarh']
+sampled in 483s
+parameters 2245: max R-hat 1.0411, min bulk ESS 73, min tail ESS 251; divergences 0; at max tree depth 0.000
+hyperparameters: {'rho': (0.8964, 0.8407, 0.947), 'sig_u': (0.0467, 0.0394, 0.0546), 'sig_seas': (0.0792, 0.0681, 0.0905)}
+largest Pearson residuals: [('Uttarakhand', '2018-07-01', 140, 93, 4.9), ('Meghalaya', '2017-02-01', 37, 17, 4.7), ('Meghalaya', '2019-03-01', 37, 19, 4.1), ('Assam', '2017-12-01', 152, 201, -3.5), ('Himachal Pradesh', '2019-06-01', 152, 117, 3.3), ('J&K & Ladakh', '2019-02-01', 37, 63, -3.2), ('Himachal Pradesh', '2014-11-01', 141, 108, 3.2), ('Meghalaya', '2018-05-01', 3, 14, -2.9)]
+share |Pearson| > 3: 0.0045; ppp excluding |r| > 4 (3 cells): 0.00
+PPC: 95% interval coverage 0.983, 50% 0.730; Pearson ppp 0.00; innovation ACF lag1 -0.053, lag2 -0.031, lag3 -0.025, lag6 -0.013, lag12 +0.008; Pearson-residual ACF {1: -0.0503239063734253, 12: -0.02799442590951053}
+                                 period  observed  expected    pct     lo    hi  p_fall  deaths_averted
+              Apr-Dec 2016 (months 0-8)      3548   4119.42 -13.87 -26.32  0.46    0.97          571.42
+             Jan-Mar 2017 (months 9-11)      1299   1300.81  -0.14 -19.81 24.17    0.50            1.81
+         Apr 2016-Mar 2017 (first year)      4847   5431.40 -10.76 -23.76  4.25    0.92          584.40
+Apr-Dec 2017 (SC highway ban in donors)      4255   4012.71   6.04 -13.71 32.01    0.30         -242.29
+                                   2018      6729   5412.84  24.32  -1.63 55.71    0.03        -1316.16
+                           Jan-Aug 2019      5087   3660.26  38.98   7.38 78.76    0.01        -1426.74
+        state            period  observed  expected     pct      lo     hi  crI_covers_zero  pred_total_pit  monthly_95pi_coverage
+Uttar Pradesh      Apr-Dec 2016     14416 14384.552   0.219 -13.666 17.250             True           0.514                  1.000
+Uttar Pradesh Apr 2016-Mar 2017     19111 18846.385   1.404 -13.267 18.186             True           0.572                  1.000
+    Rajasthan      Apr-Dec 2016      7884  8001.846  -1.473 -15.536 14.057             True           0.436                  1.000
+    Rajasthan Apr 2016-Mar 2017     10448 10555.579  -1.019 -15.476 14.951             True           0.443                  1.000
+  West Bengal      Apr-Dec 2016      4836  4799.951   0.751 -13.763 17.084             True           0.533                  1.000
+  West Bengal Apr 2016-Mar 2017      6470  6433.731   0.564 -13.527 17.142             True           0.528                  1.000
+ Chhattisgarh      Apr-Dec 2016      2726  3184.421 -14.396 -26.760 -0.065            False           0.029                  0.889
+ Chhattisgarh Apr 2016-Mar 2017      3811  4285.814 -11.079 -24.082  3.681             True           0.074                  0.889
+saved poisson_space0

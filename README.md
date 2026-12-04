@@ -71,7 +71,7 @@ Five states with their own prohibition regimes or major alcohol-policy changes a
 
 ## Changelog
 
-**v1.1.0 (December 2026).** Revision prompted by peer review.
+**v1.1.0 (December 2026).** Revision prompted by peer review ([doi:10.5281/zenodo.24823986](https://doi.org/10.5281/zenodo.24823986)).
 - **Fixed effects.** The two-way fixed-effects model with a Bihar trend is replaced by an imputation estimator. Both the trend and the fixed effects are now estimated from untreated state-months only, so post-policy months cannot bend the counterfactual.
 - **Event study.** Added a seasonal-difference event study with a joint test of the pre-policy leads.
 - **Inference.** All frequentist intervals now come from the placebo distribution. Robust standard errors were removed; they had understated uncertainty with a single treated state.

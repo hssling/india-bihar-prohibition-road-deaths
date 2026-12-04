@@ -9,6 +9,13 @@ authors:
     affiliation: "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, Karnataka, India"
 version: 1.1.0
 doi: "10.5281/zenodo.24060121"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24060121"
+    description: "Concept DOI (all versions; resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24823986"
+    description: "Version 1.1.0"
 date-released: 2026-12-04
 license: MIT
 repository-code: "https://github.com/hssling/india-bihar-prohibition-road-deaths"
